@@ -19,3 +19,5 @@ monitor.all.methods=false
 其中monitor.packages指明了要添加方法计时监控的类所在的包。每个包名支持正则表达式。如有多个包以逗号分隔，因此注意使用的正则表达式中不要出现逗号。  
 monitor.all.methods则决定了是否要对monitor.packages指定的包下的所有方法进行计时统计。设置为true，说明要对指定包下的所有方法进行计时。设置为false，则只会对含有JSpyTimer标签的类或方法进行计时统计。
 
+
+
