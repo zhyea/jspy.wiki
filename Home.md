@@ -14,7 +14,9 @@ jspy-core提供了性能数据和JVM及设备相关信息的采集能力。如�
 
 #### jspy-server
 
-jspy-server负责接收每个应用上传的指标数据并提供报表展示能力。
+jspy-server负责接收每个应用上传的指标数据并提供报表展示能力。  
+
+在jspy-server中已经集成了jspy完整的应用，这个服务本身就可以视为是jspy的一个应用范例。
 
 #### jspy-client
 
