@@ -1,7 +1,7 @@
 - JSPY工程概览
 	- [概述](https://github.com/zhyea/jspy/wiki#概述)
 	- [模块介绍](https://github.com/zhyea/jspy/wiki#模块介绍)
-- 使用及配置
+- [使用及配置](https://github.com/zhyea/jspy/wiki/使用及配置)
 	- [启动JSpy-Server](https://github.com/zhyea/jspy/wiki/使用及配置#启动jspy-server)
 	- [配置JSpy-Client](https://github.com/zhyea/jspy/wiki/使用及配置#配置jspy-client)
 - JSpy Console说明
