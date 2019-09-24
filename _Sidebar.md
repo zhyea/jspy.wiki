@@ -4,7 +4,7 @@
 - [使用及配置](https://github.com/zhyea/jspy/wiki/使用及配置)
 	- [启动JSpy-Server](https://github.com/zhyea/jspy/wiki/使用及配置#启动jspy-server)
 	- [配置JSpy-Client](https://github.com/zhyea/jspy/wiki/使用及配置#配置jspy-client)
-- JSpy Console说明
+- [JSpy Console说明](https://github.com/zhyea/jspy/wiki/JSpy-Console说明)
 	- [应用Overview](https://github.com/zhyea/jspy/wiki/JSpy-Console说明#应用overview)
 	- [应用内存数据](https://github.com/zhyea/jspy/wiki/JSpy-Console说明#应用内存信息)
 	- [应用GC数据](https://github.com/zhyea/jspy/wiki/JSpy-Console说明#应用GC数据)
