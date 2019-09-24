@@ -5,7 +5,12 @@
 
 ![APP Overview](https://raw.githubusercontent.com/zhyea/jspy/master/doc/imgs/app-overview.png)
 
-应用报表概览页上半部分动态展示了该应用近一个小时内的堆内存用量、线程信息、CPU使用率及类加载信息，下半部分是应用所在服务器的硬件信息、操作系统信息及网络信息。
+应用报表概览页上半部分动态展示了该应用近一个小时内的堆内存用量、线程信息、CPU使用率及类加载信息;  
+
+下半部分是应用所在服务器的硬件信息、操作系统信息及网络信息:
+
+![APP Overview](https://raw.githubusercontent.com/zhyea/jspy/master/doc/imgs/app-overview-server.png)
+
 
 ### 应用内存信息
 
