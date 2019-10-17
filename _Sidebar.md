@@ -1,4 +1,4 @@
-- [JSPY工程概览](https://github.com/zhyea/jspy/wik)
+- [JSPY工程概览](https://github.com/zhyea/jspy/wiki)
 	- [概述](https://github.com/zhyea/jspy/wiki#概述)
 	- [模块介绍](https://github.com/zhyea/jspy/wiki#模块介绍)
 - [使用及配置](https://github.com/zhyea/jspy/wiki/使用及配置)
