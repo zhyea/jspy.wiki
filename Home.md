@@ -1,5 +1,5 @@
 <a href="https://github.com/zhyea/jspy/wiki">
-   <img src="https://github.com/zhyea/jspy/blob/master/doc/imgs/spy.png" width="72px" height="81px" alt="JSPY" >
+   <img src="https://github.com/zhyea/jspy/blob/master/doc/imgs/spy.png" width="96px" height="108px" alt="JSPY" >
 </a>
 
 # 概述
