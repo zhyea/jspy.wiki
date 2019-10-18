@@ -1,3 +1,7 @@
+<a href="https://github.com/zhyea/jspy/wiki">
+   <img src="https://github.com/zhyea/jspy/blob/master/doc/imgs/spy.png" width="72px" height="81px" alt="JSPY" >
+</a>
+
 # 概述
 JSpy是一个Java分析工具，它提供了如下的功能：  
 * Java应用性能数据采集；
